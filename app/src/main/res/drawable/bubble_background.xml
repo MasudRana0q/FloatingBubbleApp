@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    
+    <!-- Bubble background color -->
+    <solid android:color="#FF4081" />
+    
+    <!-- Border -->
+    <stroke
+        android:width="2dp"
+        android:color="#FFFFFF" />
+    
+    <!-- Shadow effect -->
+    <gradient
+        android:startColor="#FF4081"
+        android:endColor="#E91E63"
+        android:angle="45" />
+        
+</shape>

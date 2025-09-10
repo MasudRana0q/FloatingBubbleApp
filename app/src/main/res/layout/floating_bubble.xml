@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="60dp"
+    android:layout_height="60dp">
+
+    <!-- Bubble Background Circle -->
+    <ImageView
+        android:id="@+id/bubbleIcon"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:src="@android:drawable/ic_dialog_info"
+        android:background="@drawable/bubble_background"
+        android:scaleType="centerInside"
+        android:padding="8dp" />
+
+</FrameLayout>
